@@ -7,7 +7,7 @@ SERVERS = {
     "Morgan": "play.rustlegacy.eu:28054",
 }
 
-TEST = False  # True = alert for any online server, even at 0 players (for testing)
+TEST = True  # True = alert for any online server, even at 0 players (for testing)
 
 TOPIC = os.environ["NTFY_TOPIC"]
 STATE = "state.json"
