@@ -36,7 +36,7 @@ for name, addr in SERVERS.items():
     except Exception as e:
         print(f"{name}: error {e}")
         continue
-    active = players > 0
+    active = players >= 0
     if active and not state.get(addr, False):
         notify(f"{name} now has {players}/{maxp} players")
     state[addr] = active
